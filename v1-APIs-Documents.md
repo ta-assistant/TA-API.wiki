@@ -42,7 +42,7 @@ Response:
 | message      | String. (The overall information if the response)                                  |
 | requestId    | String. (The requestId of this request)                                            |
 | workDraft    | JSON. (**If Success**, The workDraft will be returned in this property)            |
-| errorDetails | String (**If an Error occurred**, In Some case of the error. The detail might be returned in this property) |
+| errorDetails | String (**If an Error occurred**, (If any) The detail might be returned in this property) |
 
 **Example Request:**
 ```bash
