@@ -80,4 +80,13 @@ $ curl -v -X POST {PREFIX}/v1/getWorkDraft \
 }
 ```
 
+```JSON
+{
+    "statusCode": 500,
+    "message": "The work structure in the server is broken. Contact the administrator to resolve this ASAP.",
+    "requestId": "1621429798534-dxv",
+    "errorDetails": "The classroomId of this work is empty."
+}
+```
+
 </details>
