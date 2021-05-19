@@ -30,7 +30,21 @@ This is the available APIs list
   ### Get Work Draft API
 This API will return the [`workDraft`](#workDraft) related to the [`workId`](#workId) in the request
 
-Example Request:
+Request body:
+| Property | Value  |
+|----------|--------|
+| workId   | String |
+
+Response:
+| Property     | Value                                                                              |
+|--------------|------------------------------------------------------------------------------------|
+| statusCode   | int (The request status code)                                                      |
+| message      | String. (The overall information if the response)                                  |
+| requestId    | String. (The requestId of this request)                                            |
+| workDraft    | JSON. (**If Success**, The workDraft will be returned in this property)            |
+| errorDetails | String (**If an Error occurred**, In Some case of the error. The detail might be returned in this property) |
+
+**Example Request:**
 ```bash
 $ curl -v -X POST {PREFIX}/v1/getWorkDraft \
      -H 'Authorization: ApiKey' \
@@ -40,7 +54,7 @@ $ curl -v -X POST {PREFIX}/v1/getWorkDraft \
      }'
 ```
 
-Response:
+**Success Response:**
 ```JSON
 {
     "statusCode": 200,
@@ -56,4 +70,14 @@ Response:
     }
 }
 ```
+
+**Error Response:**
+```JSON
+{
+    "statusCode": 400,
+    "message": "The workId you specified was not found.",
+    "requestId": "1621429594132-c1x"
+}
+```
+
 </details>
