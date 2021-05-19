@@ -36,7 +36,7 @@ $ curl -v -X POST {PREFIX}/v1/getWorkDraft \
      -H 'Authorization: ApiKey' \
      -H 'Content-Type: application/json' \
      -d '{
-          'workId': "testWork"
+          "workId": "testWork"
      }'
 ```
 
