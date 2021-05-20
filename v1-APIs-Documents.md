@@ -1,5 +1,15 @@
 # v1 APIs Documents
 
+Note: In Progress
+
+NOTE!!: workDraft Structure:
+```JSON
+{
+  "outputDraft": ["ID",...] <--- ID is required,
+  "fileDraft": "...."
+}
+```
+
 This page contain the documents of v1 TA APIs
 
 ## Definition
