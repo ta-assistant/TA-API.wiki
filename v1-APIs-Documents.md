@@ -30,6 +30,9 @@ This is the available APIs list
   ### Get Work Draft API
 This API will return the [`workDraft`](#workDraft) related to the [`workId`](#workId) in the request
 
+Request Method:
+**GET**
+
 Request body:
 | Property | Value  |
 |----------|--------|
@@ -46,7 +49,7 @@ Response:
 
 **Example Request:**
 ```bash
-$ curl -v -X POST {PREFIX}/v1/getWorkDraft \
+$ curl -v -X GET {PREFIX}/v1/getWorkDraft \
      -H 'Authorization: ApiKey' \
      -H 'Content-Type: application/json' \
      -d '{
