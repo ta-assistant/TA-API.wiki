@@ -88,7 +88,7 @@ $ curl -v -X GET {PREFIX}/v1/getWorkDraft \
     "statusCode": 500,
     "message": "The work structure in the server is broken. Contact the administrator to resolve this ASAP.",
     "requestId": "1621429798534-dxv",
-    "errorDetails": "The classroomId of this work is empty."
+    "reasons": "The classroomId of this work is empty."
 }
 ```
 
